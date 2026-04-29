@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bài đọc song ngữ</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  background-color: #ffd6ba;
+  padding: 15px;
+  color: #7a4e3e;
+}
+
+.header-left {
+  position: absolute;
+  left: 15px;
+}
+
+.header-left a {
+  text-decoration: none;
+  color: #7a4e3e;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.header-left a:hover {
+  color: #ff6b6b;
+}
+
+.header-center {
+  font-size: 26px;
+  text-align: center;
+}
+
+body {
+  font-family: Arial;
+  background-color: #fff8f0;
+  margin: 0;
+  text-align: center;
+}
+
+/* HEADER */
+header {
+  background-color: #ffd6ba;
+  padding: 15px;
+  color: #7a4e3e;
+}
+
+.header-center {
+  font-size: 28px;
+}
+
+/* BUTTON */
+.controls {
+  margin: 20px;
+}
+
+button {
+  padding: 10px 16px;
+  margin: 5px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #a0e7e5;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #ffb3ba;
+}
+
+/* CONTENT */
+.container {
+  width: 80%;
+  margin: auto;
+  text-align: left;
+  font-size: 22px;
+}
+
+.pair {
+  margin-bottom: 12px;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.pair.active {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  transform: scale(1.02);
+}
+
+/* EN */
+.en {
+  background: #d8f3dc;
+  padding: 12px;
+}
+
+/* VI */
+.vi {
+  background: #e3fdfd;
+  padding: 12px;
+  font-style: italic;
+  display: none;
+}
+
+/* footer */
+footer {
+  margin-top: 30px;
+  padding: 20px;
+  background: #fff0e1;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="header-left">
+    <a href="https://ketng91.github.io/khoathpt_Luyendocsongngu/#">
+      <i class="fa-solid fa-house"></i> Home
+    </a>
+  </div>
+
+  <div class="header-center">
+    LUYỆN ĐỌC DỊCH - Echo chambers
+  </div>
+</header>
+
+<div class="controls">
+  <button onclick="autoPlay()">▶ Auto đọc</button>
+  <button onclick="stopAuto()">⏹ Dừng</button>
+
+<button onclick="toggleAllVI()" id="toggleBtn">Hiện bản dịch</button>
+</div>
+
+<div class="container">
+
+
+  <div class="pair" onclick="toggleVI(this)">
+    <p class="en">Digital media have dramatically changed how we consume information, largely due to the effects of social media.</p>
+    <p class="vi">Truyền thông kỹ thuật số đã thay đổi mạnh mẽ cách chúng ta tiếp nhận thông tin, phần lớn do ảnh hưởng của mạng xã hội.</p>
+  </div>
+
+  <div class="pair" onclick="toggleVI(this)">
+    <p class="en">These digital sites provide users with highly personalized news feeds, carefully curated to align with their past interactions such as what they have liked, followed, commented on, etc.</p>
+    <p class="vi">Những nền tảng này cung cấp cho người dùng các dòng tin tức được cá nhân hóa cao, được chọn lọc kỹ lưỡng dựa trên các tương tác trước đó như lượt thích, theo dõi, bình luận, v.v.</p>
+  </div>
+
+  <div class="pair" onclick="toggleVI(this)">
+    <p class="en">This algorithmic tailoring often leads to the formation of "echo chambers", situations where individuals are mainly exposed to information that reinforces their existing beliefs.</p>
+    <p class="vi">Sự điều chỉnh bằng thuật toán này thường dẫn đến việc hình thành “buồng vang thông tin”, nơi người dùng chủ yếu tiếp xúc với những thông tin củng cố niềm tin sẵn có của họ.</p>
+  </div>
+
+  <div class="pair" onclick="toggleVI(this)">
+    <p class="en">Such selective exposure not only limits intellectual growth but also cultivates a fragmented understanding of complex issues, where diverse perspectives are systematically sidelined.</p>
+    <p class="vi">Sự tiếp xúc chọn lọc này không chỉ hạn chế sự phát triển trí tuệ mà còn tạo ra cách hiểu rời rạc về các vấn đề phức tạp, nơi các quan điểm đa chiều bị gạt ra bên lề.</p>
+  </div>
+
+  <div class="pair" onclick="toggleVI(this)">
+    <p class="en">Because of this lack of variety, a shared reality can become elusive, replaced by separate, one-sided versions.</p>
+    <p class="vi">Do thiếu sự đa dạng này, một thực tế chung trở nên khó đạt được, thay vào đó là những phiên bản phiến diện, tách biệt.</p>
+  </div>
+
+  <div class="pair" onclick="toggleVI(this)">
+    <p class="en">The root cause of these echo chambers lies in confirmation bias, a human cognitive tendency.</p>
+    <p class="vi">Nguyên nhân gốc rễ của các “buồng vang” này nằm ở thiên kiến xác nhận, một xu hướng nhận thức của con người.</p>
+  </div>
+
+  <div class="pair" onclick="toggleVI(this)">
+    <p class="en">It drives individuals to seek out, interpret, and favor information that supports their pre-existing beliefs, while simultaneously downplaying or rejecting information that contradicts those views.</p>
+    <p class="vi">Nó khiến con người tìm kiếm, diễn giải và ưu tiên những thông tin ủng hộ niềm tin sẵn có, đồng thời xem nhẹ hoặc bác bỏ những thông tin trái ngược.</p>
+  </div>
+
+  <div class="pair" onclick="toggleVI(this)">
+    <p class="en">Every social media platform, in pursuit of maximizing user engagement and, consequently, advertising revenue, unintentionally amplifies this natural tendency.</p>
+    <p class="vi">Mỗi nền tảng mạng xã hội, nhằm tối đa hóa mức độ tương tác và doanh thu quảng cáo, vô tình khuếch đại xu hướng tự nhiên này.</p>
+  </div>
+
+  <div class="pair" onclick="toggleVI(this)">
+    <p class="en">By prioritizing content that resonates with a user's current belief system, its algorithms create a feedback loop, making it less likely for individuals to encounter challenging or differing viewpoints.</p>
+    <p class="vi">Bằng cách ưu tiên nội dung phù hợp với hệ niềm tin hiện tại của người dùng, các thuật toán tạo ra một vòng lặp phản hồi, khiến người dùng ít có khả năng tiếp cận các quan điểm khác biệt hoặc mang tính thách thức.</p>
+  </div>
+
+  <div class="pair" onclick="toggleVI(this)">
+    <p class="en">This continuous validation, while psychologically comforting, significantly impedes the development of critical thinking skills and open-mindedness.</p>
+    <p class="vi">Sự xác nhận liên tục này, dù mang lại cảm giác dễ chịu về mặt tâm lý, lại cản trở đáng kể sự phát triển của tư duy phản biện và sự cởi mở.</p>
+  </div>
+
+  <div class="pair" onclick="toggleVI(this)">
+    <p class="en">The impact of echo chambers on society is also concerning.</p>
+    <p class="vi">Tác động của “buồng vang thông tin” đối với xã hội cũng rất đáng lo ngại.</p>
+  </div>
+
+  <div class="pair" onclick="toggleVI(this)">
+    <p class="en">Social media sites that restrict users' access to opposing viewpoints and reinforce their existing viewpoints could potentially exacerbate societal division.</p>
+    <p class="vi">Các nền tảng mạng xã hội hạn chế người dùng tiếp cận quan điểm trái chiều và củng cố niềm tin sẵn có có thể làm trầm trọng thêm sự chia rẽ trong xã hội.</p>
+  </div>
+
+  <div class="pair" onclick="toggleVI(this)">
+    <p class="en">For instance, on the issue of climate change, one user might only see posts downplaying environmental risks, while another is exposed exclusively to catastrophic warnings.</p>
+    <p class="vi">Ví dụ, về vấn đề biến đổi khí hậu, một người chỉ thấy các bài viết xem nhẹ rủi ro môi trường, trong khi người khác chỉ tiếp xúc với những cảnh báo mang tính thảm họa.</p>
+  </div>
+
+  <div class="pair" onclick="toggleVI(this)">
+    <p class="en">Since each group relies on completely disparate bodies of fact, there is little basis for them to share any kind of mutual understanding.</p>
+    <p class="vi">Vì mỗi nhóm dựa vào những nguồn thông tin hoàn toàn khác nhau, nên gần như không có cơ sở để đạt được sự hiểu biết chung.</p>
+  </div>
+
+  <div class="pair" onclick="toggleVI(this)">
+    <p class="en">Ultimately, this lack of shared understanding can contribute to impeding cooperation needed to resolve shared global problems.</p>
+    <p class="vi">Cuối cùng, sự thiếu hiểu biết chung này có thể cản trở sự hợp tác cần thiết để giải quyết các vấn đề toàn cầu.</p>
+  </div>
+
+  <div class="pair" onclick="toggleVI(this)">
+    <p class="en">Breaking free from these echo chambers requires a conscious effort.</p>
+    <p class="vi">Thoát khỏi các “buồng vang” này đòi hỏi nỗ lực có ý thức.</p>
+  </div>
+
+  <div class="pair" onclick="toggleVI(this)">
+    <p class="en">Doing so involves cultivating digital literacy, actively seeking out diverse and credible sources of information, and critically evaluating content rather than passively consuming what algorithms present to us.</p>
+    <p class="vi">Điều đó bao gồm việc phát triển kỹ năng hiểu biết số, chủ động tìm kiếm các nguồn thông tin đa dạng và đáng tin cậy, đồng thời đánh giá nội dung một cách phản biện thay vì thụ động tiếp nhận những gì thuật toán cung cấp.</p>
+  </div>
+
+  <div class="pair" onclick="toggleVI(this)">
+    <p class="en">Only through such proactive measures can individuals cultivate a more comprehensive understanding of the world, thereby fostering a more inclusive exchange of ideas across the increasingly fractured digital landscape.</p>
+    <p class="vi">Chỉ thông qua những biện pháp chủ động như vậy, mỗi cá nhân mới có thể xây dựng một cái nhìn toàn diện hơn về thế giới, từ đó thúc đẩy sự trao đổi ý tưởng bao trùm hơn trong bối cảnh kỹ thuật số ngày càng phân mảnh.</p>
+  </div>
+
+</div>
+
+<footer>© Lớp Anh thầy Kết</footer>
+
+<script>
+let showAll = false;
+
+function toggleAllVI() {
+  const viList = document.querySelectorAll('.vi');
+  const btn = document.getElementById('toggleBtn');
+
+  showAll = !showAll;
+
+  viList.forEach(v => {
+    v.style.display = showAll ? 'block' : 'none';
+  });
+
+  btn.innerText = showAll ? 'Ẩn bản dịch' : 'Hiện bản dịch';
+}
+
+/* ===== TOGGLE DỊCH TỪNG CÂU ===== */
+function toggleVI(el) {
+  const vi = el.querySelector('.vi');
+  vi.style.display = (vi.style.display === 'block') ? 'none' : 'block';
+}
+
+/* ===== SPEECH ===== */
+function speak(text) {
+  const utter = new SpeechSynthesisUtterance(text);
+  utter.lang = 'en-US';
+  utter.rate = 0.9;
+  speechSynthesis.speak(utter);
+}
+
+/* DOUBLE CLICK ĐỂ NGHE */
+document.querySelectorAll('.pair').forEach(pair => {
+  pair.addEventListener('dblclick', () => {
+    const text = pair.querySelector('.en').innerText;
+    speechSynthesis.cancel();
+    speak(text);
+  });
+});
+
+/* ===== AUTO ĐỌC ===== */
+let index = 0;
+let interval;
+
+function autoPlay() {
+  const pairs = document.querySelectorAll('.pair');
+  index = 0;
+
+  speechSynthesis.cancel();
+
+  interval = setInterval(() => {
+    if (index >= pairs.length) {
+      clearInterval(interval);
+      return;
+    }
+
+    const text = pairs[index].querySelector('.en').innerText;
+    speak(text);
+
+    index++;
+  }, 3500);
+}
+
+function stopAuto() {
+  clearInterval(interval);
+  speechSynthesis.cancel();
+}
+</script>
+
+</body>
+</html>
